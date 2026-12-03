@@ -1,10 +1,10 @@
-// 1. Atualiza o ano automaticamente no rodapé
+// Atualiza o ano automaticamente no rodapé
 const yearEl = document.getElementById('year');
 if (yearEl) {
     yearEl.textContent = new Date().getFullYear();
 }
 
-// 2. DARKMODE (Com a sua lógica exata)
+// Modo escuro 
 const themeToggle = document.getElementById('theme-toggle');
 
 if (themeToggle) {
@@ -22,7 +22,7 @@ if (themeToggle) {
     });
 }
 
-// Salva o status do darkmode ao carregar a página
+// Salva o status do modo escuro ao carregar a página
 window.onload = function () {
     if (localStorage.getItem('tema') === 'dark') {
         document.body.classList.add('darkmode');
@@ -30,7 +30,7 @@ window.onload = function () {
     }
 };
 
-// 3. Copiar E-mail
+// Copiar E-mail
 const copyBtn = document.getElementById('copy-email');
 if (copyBtn) {
     copyBtn.addEventListener('click', () => {
@@ -42,7 +42,7 @@ if (copyBtn) {
     });
 }
 
-// Menu responsivo para dispositivos móveis
+// responsividade para dispositivos móveis
 const menuToggle = document.getElementById('menu-toggle');
 const nav = document.querySelector('.nav');
 if (menuToggle && nav) {
