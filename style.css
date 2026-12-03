@@ -1,4 +1,4 @@
-/* Reset Básico */
+
 * {
     margin: 0;
     padding: 0;
@@ -803,7 +803,6 @@ body.darkmode {
 img, svg { max-width: 100%; }
 .tech-tag svg { flex-shrink: 0; }
 section[id] { scroll-margin-top: 68px; }
-
 .hero-grid > *,
 .featured-project > *,
 .contact-grid-2 > *,
@@ -813,7 +812,6 @@ h1, h2, h3,
 .contact-card p,
 .contact-card .btn-link,
 .social-box span { overflow-wrap: anywhere; }
-
 .code-body { max-width: 100%; }
 .card-top { flex-wrap: wrap; gap: 8px; }
 .hero h1 { font-size: clamp(1.75rem, 5vw, 2.75rem); }
@@ -889,3 +887,6 @@ h1, h2, h3,
 @media (max-width: 600px) {
     .code-body { white-space: pre-wrap; overflow-wrap: anywhere; }
 }
+
+.code-body { white-space: pre-wrap; overflow-wrap: anywhere; overflow-x: hidden; }
+.code-body { white-space: pre-wrap; overflow-wrap: anywhere; overflow-x: hidden; }
