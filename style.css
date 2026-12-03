@@ -799,3 +799,93 @@ body.darkmode {
         box-shadow: var(--shadow);
     }
 }
+
+img, svg { max-width: 100%; }
+.tech-tag svg { flex-shrink: 0; }
+section[id] { scroll-margin-top: 68px; }
+
+.hero-grid > *,
+.featured-project > *,
+.contact-grid-2 > *,
+.social-box > div { min-width: 0; }
+
+h1, h2, h3,
+.contact-card p,
+.contact-card .btn-link,
+.social-box span { overflow-wrap: anywhere; }
+
+.code-body { max-width: 100%; }
+.card-top { flex-wrap: wrap; gap: 8px; }
+.hero h1 { font-size: clamp(1.75rem, 5vw, 2.75rem); }
+.section-header h2 { font-size: clamp(1.5rem, 4.5vw, 2rem); }
+
+/* Tablet */
+@media (max-width: 900px) {
+    .hero-grid,
+    .featured-project { grid-template-columns: minmax(0, 1fr); }
+    .hero-grid { gap: 36px; }
+    .featured-project { padding: 28px; gap: 24px; }
+    .calculator-preview { max-width: 100%; min-height: 0; }
+}
+
+/* Menu hambúrguer */
+@media (max-width: 768px) {
+    .section { padding: 56px 0; }
+    .section-header { margin-bottom: 32px; }
+    .contact-grid-2 { grid-template-columns: minmax(0, 1fr); }
+
+    .header-content { position: relative; gap: 8px; }
+    .menu-toggle {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        margin-left: auto;
+    }
+    .btn-icon { min-width: 44px; min-height: 44px; }
+
+    .nav { display: none; }
+    .nav.nav-open {
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        max-height: calc(100vh - 68px);
+        overflow-y: auto;
+        padding: 8px 24px 16px;
+        background: var(--bg-alt);
+        border-bottom: 1px solid var(--border);
+        box-shadow: var(--shadow);
+    }
+    .nav.nav-open a { padding: 12px 0; font-size: 1rem; }
+}
+
+/* Celular */
+@media (max-width: 600px) {
+    .container { padding: 0 16px; }
+    .section { padding: 44px 0; }
+    .status-badge { border-radius: 12px; }
+    .dot { flex-shrink: 0; }
+    .description { font-size: 1rem; }
+    .btn-group { flex-direction: column; }
+    .btn { justify-content: center; text-align: center; width: 100%; }
+    .socials span { width: 100%; }
+    .socials a { flex: 1 1 auto; justify-content: center; }
+    .code-card,
+    .card,
+    .featured-project { padding: 18px; border-radius: 16px; }
+    .code-body { font-size: 0.75rem; }
+    .featured-info h3 { font-size: 1.4rem; }
+    .calculator-preview { display: none; } 
+    .timeline { padding-left: 20px; }
+    .timeline-dot { left: -28px; }
+    .experience-list { margin-left: 16px; }
+    .form-group input,
+    .form-group textarea { font-size: 16px; }
+}
+
+@media (max-width: 600px) {
+    .code-body { white-space: pre-wrap; overflow-wrap: anywhere; }
+}
